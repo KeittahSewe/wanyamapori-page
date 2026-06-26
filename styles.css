@@ -1,0 +1,74 @@
+/* Reset & base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f0;
+  color: #222;
+  padding: 20px;
+}
+
+/* Responsive container */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+/* Responsive video */
+video {
+  width: 100%;
+  max-width: 720px;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+.description {
+  margin: 16px auto;
+  max-width: 600px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Accessibility: visible focus ring */
+button:focus {
+  outline: 3px solid #ffeb3b;
+}
+
+button:hover {
+  background-color: #1b5e20;
+}
+
+/* Responsive: smaller screens */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
